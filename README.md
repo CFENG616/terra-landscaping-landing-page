@@ -1,7 +1,9 @@
 # Terra Landscaping
 
-[Live website](https://terra-landscaping.netlify.app/)
-[Design case study on Behance](https://www.behance.net/gallery/260190073/Terra-Landscaping-Landing-Page-Design-Development)
+## Project Links
+
+- **Live Demo** — [Netlify](https://terra-landscaping.netlify.app/)
+- **Design & UI** — [Behance](https://www.behance.net/gallery/260190073/Terra-Landscaping-Landing-Page-Design-Development)
 
 A responsive landing page for a fictional landscaping company in Edmonton, Alberta. I designed the page in Figma and built it with HTML, CSS and vanilla JavaScript.
 
