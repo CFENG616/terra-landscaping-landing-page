@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Terra Landscaping's lawn care, garden design and outdoor maintenance services in this responsive concept website for Edmonton.">
+    <title>Terra Landscaping | Landscaping Services in Edmonton</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,700&amp;family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body id="top">
+    <header class="site-header">
+        <div class="header-container">
+            <a class="site-logo" href="#top">
+                <span class="logo-brand">Terra</span>
+                <span class="logo-descriptor">Landscaping</span>
+            </a>
+
+            <button class="menu-toggle" type="button">
+                <img src="assets/icons/icon-menu.svg" alt="Menu">
+            </button>
+
+            <div class="nav-panel" id="nav-panel">
+                <nav class="primary-nav">
+                    <ul>
+                        <li class="mobile-only"><a href="#top">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="mobile-actions">
+                    <a class="button button-primary" href="#quote-form">Get a Free Quote</a>
+                    <a class="button button-secondary" href="#projects">See Our Work</a>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <a class="button button-primary" href="#quote-form">
+                    Get a Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- HERO BANNER -->
+        <section class="hero">
+            <img class="hero-image" src="assets/img/hero.webp" alt=""
+                 width="1920" height="1080" fetchpriority="high">
+
+            <div class="container hero-content">
+                <h1 id="hero-title">
+                    <span class="heading-light">Landscapes</span>
+                    <span class="heading-bold">Feel Like Home</span>
+                </h1>
+                <p>From weekly lawn care to full garden redesigns, Terra Landscaping brings reliable, detail-oriented outdoor work to homes and businesses across Edmonton.</p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#quote-form">Get a Free Quote</a>
+                    <a class="button button-secondary" href="#projects">See Our Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT TERRA -->
+        <section class="about section" id="about">
+            <div class="container about-layout">
+                <div class="about-content">
+                    <h2 id="about-title">
+                        <span class="heading-light">About</span>
+                        <span class="heading-bold">Terra</span>
+                    </h2>
+                    <p class="section-subtitle">Trusted local landscaping, done right</p>
+                    <p>For over 12 years, we've helped Edmonton homeowners and businesses create and maintain beautiful outdoor spaces. Locally owned, licensed, insured, and WCB-covered, we're committed to quality workmanship and dependable service.</p>
+                </div>
+
+                <dl class="stats">
+                    <div class="stat">
+                        <dt>Years in Business</dt>
+                        <dd>12+</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Client Satisfaction</dt>
+                        <dd>98%</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Projects Completed</dt>
+                        <dd>500+</dd>
+                    </div>
+                    <div class="stat">
+                        <dt>Google Rating</dt>
+                        <dd>4.9</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- OUR SERVICES -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 id="services-title">
+                            <span class="heading-light">Our</span>
+                            <span class="heading-bold">Services</span>
+                        </h2>
+                        <p class="section-subtitle">Landscaping solutions for every space</p>
+                    </div>
+                    <a class="button button-secondary-dark" href="#service-list">View All Services</a>
+                </div>
+
+                <div class="service-grid" id="service-list">
+                    <article class="service-card image-card" id="lawn-care">
+                        <img class="card-image" src="assets/img/lawn-care.webp" alt=""
+                             width="800" height="1193" loading="lazy">
+                        <a class="card-link" href="#quote-form" data-service="lawn-care">
+                            <picture>
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="Request a quote">
+                            </picture>
+                        </a>
+                        <div class="card-content">
+                            <h3><span>Lawn</span> <span>Care</span></h3>
+                            <p>Mowing, edging, fertilizing, and seasonal cleanups that keep your lawn healthy year-round.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card image-card" id="garden-design">
+                        <img class="card-image" src="assets/img/garden-design.webp" alt=""
+                             width="800" height="1199" loading="lazy">
+                        <a class="card-link" href="#quote-form" data-service="garden-design">
+                            <picture>
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="Request a quote">
+                            </picture>
+                        </a>
+                        <div class="card-content">
+                            <h3><span>Garden</span> <span>Design</span></h3>
+                            <p>Custom planting plans, raised beds, and hardscaping that fit your space and your style perfectly.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card image-card" id="outdoor-maintenance">
+                        <img class="card-image" src="assets/img/outdoor-maintenance.webp" alt=""
+                             width="800" height="1067" loading="lazy">
+                        <a class="card-link" href="#quote-form" data-service="outdoor-maintenance">
+                            <picture>
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="Request a quote">
+                            </picture>
+                        </a>
+                        <div class="card-content">
+                            <h3><span>Outdoor</span> <span>Maintenance</span></h3>
+                            <p>Ongoing upkeep for residential and commercial properties, scheduled around your needs.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR PROJECTS -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 id="projects-title">
+                            <span class="heading-light">Our</span>
+                            <span class="heading-bold">Projects</span>
+                        </h2>
+                        <p class="section-subtitle">Recent work across Edmonton</p>
+                    </div>
+                    <a class="button button-secondary-dark" href="#project-list">See Our Work</a>
+                </div>
+
+                <div class="project-accordion" id="project-list">
+                    <details class="project-card" name="projects" open>
+                        <summary class="project-summary">
+                            <img class="card-image" src="assets/img/project-riverbend.webp" alt=""
+                                 width="1600" height="1067" loading="lazy">
+                            <span class="project-title">
+                                <span class="project-number">01</span>
+                                <span class="project-name">Riverbend</span>
+                            </span>
+                            <span class="project-description">Backyard patio and garden redesign</span>
+                            <picture class="project-arrow">
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="">
+                            </picture>
+                        </summary>
+                    </details>
+
+                    <details class="project-card" name="projects">
+                        <summary class="project-summary">
+                            <img class="card-image" src="assets/img/project-windermere.webp" alt=""
+                                 width="1600" height="1200" loading="lazy">
+                            <span class="project-title">
+                                <span class="project-number">02</span>
+                                <span class="project-name">Windermere</span>
+                            </span>
+                            <span class="project-description">Full sod replacement and irrigation</span>
+                            <picture class="project-arrow">
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="">
+                            </picture>
+                        </summary>
+                    </details>
+
+                    <details class="project-card" name="projects">
+                        <summary class="project-summary">
+                            <img class="card-image" src="assets/img/project-terwillegar.webp" alt=""
+                                 width="1600" height="1067" loading="lazy">
+                            <span class="project-title">
+                                <span class="project-number">03</span>
+                                <span class="project-name">Terwillegar</span>
+                            </span>
+                            <span class="project-description">Commercial grounds maintenance</span>
+                            <picture class="project-arrow">
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="">
+                            </picture>
+                        </summary>
+                    </details>
+
+                    <details class="project-card" name="projects">
+                        <summary class="project-summary">
+                            <img class="card-image" src="assets/img/project-glenora.webp" alt=""
+                                 width="1600" height="1065" loading="lazy">
+                            <span class="project-title">
+                                <span class="project-number">04</span>
+                                <span class="project-name">Glenora</span>
+                            </span>
+                            <span class="project-description">Raised garden beds and pathway installation</span>
+                            <picture class="project-arrow">
+                                <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-up-right.svg">
+                                <img src="assets/icons/icon-arrow-up-right-small.svg" alt="">
+                            </picture>
+                        </summary>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container testimonial-carousel">
+
+                <button class="carousel-button carousel-prev" type="button" disabled>
+                    <picture>
+                        <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-left-circle.svg">
+                        <img src="assets/icons/icon-arrow-left-circle-small.svg" alt="Previous review">
+                    </picture>
+                </button>
+
+                <div class="testimonial-slides" id="testimonial-slides">
+                    <figure class="testimonial-slide">
+                        <blockquote>
+                            <p>“Terra transformed our backyard in a weekend. Professional, punctual, and the results speak for themselves.”</p>
+                        </blockquote>
+                        <figcaption>Marnie K., Homeowner</figcaption>
+                    </figure>
+                    <figure class="testimonial-slide" hidden>
+                        <blockquote>
+                            <p>“We switched to Terra for our office property's landscaping and haven't looked back. Reliable every time.”</p>
+                        </blockquote>
+                        <figcaption>Devon R., Property Manager</figcaption>
+                    </figure>
+                </div>
+
+                <button class="carousel-button carousel-next" type="button" disabled>
+                    <picture>
+                        <source media="(min-width: 1024px)" srcset="assets/icons/icon-arrow-right-circle.svg">
+                        <img class="mobile-next-icon" src="assets/icons/icon-arrow-left-circle-small.svg" alt="Next review">
+                    </picture>
+                </button>
+            </div>
+        </section>
+
+        <!-- HOW WE WORK -->
+        <section class="process section" id="process">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="process-title">
+                        <span class="heading-light">How We</span>
+                        <span class="heading-bold">Work</span>
+                    </h2>
+                    <a class="button button-secondary-dark" href="#quote-form">Get a Free Quote</a>
+                </div>
+
+                <ol class="process-grid">
+                    <li class="process-card image-card">
+                        <img class="card-image" src="assets/img/consult-quote.webp" alt=""
+                             width="800" height="1200" loading="lazy">
+                        <span class="step-number">Step 01</span>
+                        <div class="card-content">
+                            <h3>Consult &amp; <span>Quote</span></h3>
+                            <p>We discuss your needs, assess your property, and provide a clear quote and timeline.</p>
+                        </div>
+                    </li>
+
+                    <li class="process-card image-card">
+                        <img class="card-image" src="assets/img/design-install.webp" alt=""
+                             width="800" height="1200" loading="lazy">
+                        <span class="step-number">Step 02</span>
+                        <div class="card-content">
+                            <h3>Design &amp; <span>Install</span></h3>
+                            <p>We bring your vision to life with quality materials and careful workmanship.</p>
+                        </div>
+                    </li>
+
+                    <li class="process-card image-card">
+                        <img class="card-image" src="assets/img/maintain-follow-up.webp" alt=""
+                             width="800" height="1067" loading="lazy">
+                        <span class="step-number">Step 03</span>
+                        <div class="card-content">
+                            <h3>Maintain &amp; <span>Follow-Up</span></h3>
+                            <p>We follow up after your project and offer ongoing maintenance as needed.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- FINAL CALL TO ACTION -->
+        <section class="cta">
+            <img class="cta-image" src="assets/img/cta.webp" alt=""
+                 width="1920" height="1280" loading="lazy">
+
+            <div class="container cta-content">
+                <h2 id="cta-title">
+                    <span class="heading-light">Ready for a Yard</span>
+                    <span class="heading-bold">You're Proud Of?</span>
+                </h2>
+                <p class="section-subtitle">Let's talk about your next outdoor project.</p>
+                <a class="button button-primary" href="#quote-form">Get a Free Quote</a>
+            </div>
+        </section>
+
+        <!-- 08. CONTACT & QUOTE FORM -->
+        <section class="contact section" id="contact">
+            <div class="container contact-layout">
+                <div class="contact-content">
+                    <h2 id="contact-title">
+                        <span class="heading-light">Contact</span>
+                        <span class="heading-bold">Terra</span>
+                    </h2>
+                    <p class="section-subtitle">Tell us about your landscaping needs. We'd love to hear from you.</p>
+
+                    <!-- Sample contact details for the concept website. -->
+                    <address class="contact-info">
+                        <ul>
+                            <li>
+                                <img src="assets/icons/icon-map-pin.svg" alt="">
+                                <span>Edmonton, AB</span>
+                            </li>
+                            <li>
+                                <img src="assets/icons/icon-smartphone.svg" alt="">
+                                <span>888 888 8888</span>
+                            </li>
+                            <li>
+                                <img src="assets/icons/icon-mail.svg" alt="">
+                                <span>hello@terralandscaping.ca</span>
+                            </li>
+                            <li>
+                                <img src="assets/icons/icon-map.svg" alt="">
+                                <span>Serving Edmonton, Sherwood Park, St. Albert, and Spruce&nbsp;Grove</span>
+                            </li>
+                        </ul>
+                    </address>
+                </div>
+
+                <form class="quote-form" id="quote-form" method="post">
+
+                    <div class="form-group">
+                        <label for="full-name">Full Name <span>*</span></label>
+                        <input type="text" id="full-name" name="full-name"
+                               placeholder="Enter your full name" autocomplete="name" required>
+                        <small class="field-error" id="name-error" hidden></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-information">Email or Phone Number <span>*</span></label>
+                        <input type="text" id="contact-information" name="contact-information"
+                               placeholder="Enter your contact details" required>
+                        <small class="field-error" id="contact-error" hidden></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-needed">Service Needed <span>*</span></label>
+                        <select id="service-needed" name="service-needed" required>
+                            <option value="" selected disabled>Select a service</option>
+                            <option value="lawn-care">Lawn Care</option>
+                            <option value="garden-design">Garden Design</option>
+                            <option value="outdoor-maintenance">Outdoor Maintenance</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <small class="field-error" id="service-error" hidden></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span>*</span></label>
+                        <textarea id="message" name="message" rows="4"
+                                  placeholder="Tell us about your project" required></textarea>
+                        <small class="field-error" id="message-error" hidden></small>
+                    </div>
+
+                    <button class="button button-primary-dark" type="submit" disabled>
+                        Get a Free Quote
+                    </button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a class="footer-logo" href="#top">
+                    <strong>Terra</strong>
+                    <span>Landscaping</span>
+                    <span>Ltd.</span>
+                </a>
+
+                <nav class="footer-nav">
+                    <div class="footer-column">
+                        <h2>Support</h2>
+                        <ul>
+                            <li><a href="#services">Our Services</a></li>
+                            <li><a href="#process">Work Process</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h2>Links</h2>
+                        <ul>
+                            <li><a href="#about">About Terra</a></li>
+                            <li><a href="#projects">Our Projects</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h2>Services</h2>
+                        <ul>
+                            <li><a href="#lawn-care">Lawn Care</a></li>
+                            <li><a href="#garden-design">Garden Design</a></li>
+                            <li><a href="#outdoor-maintenance">Outdoor Maintenance</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Terra Landscaping Ltd. All Rights Reserved.</p>
+                <p>Designed &amp; Developed by Chenchen Feng</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
